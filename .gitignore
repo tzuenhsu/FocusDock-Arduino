@@ -1,0 +1,24 @@
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor temporary files
+*.swp
+*.swo
+
+# Arduino build artifacts
+build/
+*.hex
+*.elf
+*.map
+
+# Local IDE settings
+.vscode/
+.idea/
