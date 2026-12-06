@@ -22,3 +22,6 @@ build/
 # Local IDE settings
 .vscode/
 .idea/
+
+
+# FocusDock local development ignore rules
