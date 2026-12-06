@@ -322,3 +322,24 @@ OLED Framebuffer 使用動態記憶體配置，因此 Arduino IDE 顯示的 Glob
 
 \*FocusDock — An embedded system project for physical focus-time tracking.\*
 
+
+## 實體作品展示
+
+### 完整硬體
+![FocusDock 完整系統](images/hardware_overview.jpg)
+
+### 硬體接線
+![FocusDock 硬體接線](images/hardware_wiring.jpg)
+
+### 感測操作示意
+以下照片以手掌代替手機，展示物體靠近 FC-51 感測器時的操作情境。
+![FC-51 感測操作示意](images/actual_usage_hand_demo.jpg)
+
+### OLED 四種狀態
+| WAITING | TIMING |
+|---|---|
+| ![WAITING](images/oled_waiting.jpg) | ![TIMING](images/oled_timing.jpg) |
+
+| PAUSED | COMPLETED |
+|---|---|
+| ![PAUSED](images/oled_paused.jpg) | ![COMPLETED](images/oled_completed.jpg) |
